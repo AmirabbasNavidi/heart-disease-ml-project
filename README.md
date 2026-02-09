@@ -77,7 +77,7 @@ The best-performing model achieved strong classification performance after handl
 
 ## 👨‍💻 Author
 
-**AmirAbbas-Navidi**
+**Amirabbas-Navidi**
 
 Machine Learning enthusiast focused on data analysis and AI.
 
